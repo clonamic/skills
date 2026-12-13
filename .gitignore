@@ -31,6 +31,10 @@ test/
 .codex/
 .cursor/
 .grok/
+.gemini/
+.opencode/
+CLAUDE.local.md
+GEMINI.md
 Docs/
 
 # local data and archives
